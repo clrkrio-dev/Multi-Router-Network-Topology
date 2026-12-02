@@ -81,7 +81,7 @@ Add your actual testing screenshots and results here.
 
 ### Complete Network Topology
 
-![Multi-Router Hybrid Network Topology](screenshots/network-topology.png)
+![Multi-Router Hybrid Network Topology](MultiRouterTopology.png)
 
 *Complete network infrastructure designed and simulated using Cisco Packet Tracer.*
 
